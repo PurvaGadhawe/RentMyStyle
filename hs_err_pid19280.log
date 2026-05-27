@@ -1,0 +1,367 @@
+#
+# A fatal error has been detected by the Java Runtime Environment:
+#
+#  EXCEPTION_ACCESS_VIOLATION (0xc0000005) at pc=0x00007ffcf5a86cde, pid=19280, tid=19352
+#
+# JRE version:  (21.0.10+7) (build )
+# Java VM: OpenJDK 64-Bit Server VM (21.0.10+7-LTS, mixed mode, sharing, tiered, compressed oops, compressed class ptrs, g1 gc, windows-amd64)
+# Problematic frame:
+# V  [jvm.dll+0x316cde]
+#
+# No core dump will be written. Minidumps are not enabled by default on client versions of Windows
+#
+#
+
+---------------  S U M M A R Y ------------
+
+Command Line: -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 -Dclassworlds.conf=C:\Users\purva\.m2\wrapper\dists\apache-maven-3.9.11\03d7e36a140982eea48e22c1dcac01d8862b2550b2939e09a0809bbc5182a5bc\bin\m2.conf -Dmaven.home=C:\Users\purva\.m2\wrapper\dists\apache-maven-3.9.11\03d7e36a140982eea48e22c1dcac01d8862b2550b2939e09a0809bbc5182a5bc -Dlibrary.jansi.path=C:\Users\purva\.m2\wrapper\dists\apache-maven-3.9.11\03d7e36a140982eea48e22c1dcac01d8862b2550b2939e09a0809bbc5182a5bc\lib\jansi-native -Dmaven.multiModuleProjectDirectory=D:\RentMyStyle_Final\RentMyStyle\project\demo\demo org.codehaus.plexus.classworlds.launcher.Launcher spring-boot:run
+
+Host: 12th Gen Intel(R) Core(TM) i5-1235U, 12 cores, 7G,  Windows 11 , 64 bit Build 26100 (10.0.26100.7920)
+Time: Sat Mar 14 00:12:09 2026 India Standard Time elapsed time: 0.019573 seconds (0d 0h 0m 0s)
+
+---------------  T H R E A D  ---------------
+
+Current thread (0x000001ff8903ea20):  JavaThread "Unknown thread" [_thread_in_vm, id=19352, stack(0x000000c114a00000,0x000000c114b00000) (1024K)]
+
+Stack: [0x000000c114a00000,0x000000c114b00000],  sp=0x000000c114aff110,  free space=1020k
+Native frames: (J=compiled Java code, j=interpreted, Vv=VM code, C=native code)
+V  [jvm.dll+0x316cde]
+V  [jvm.dll+0x317658]
+V  [jvm.dll+0x67fd59]
+V  [jvm.dll+0x67ff89]
+V  [jvm.dll+0x67f30b]
+V  [jvm.dll+0x67aae8]
+V  [jvm.dll+0x87eb27]
+V  [jvm.dll+0x3c4a81]
+V  [jvm.dll+0x867d25]
+V  [jvm.dll+0x457b31]
+V  [jvm.dll+0x459721]
+C  [jli.dll+0x52d0]
+C  [ucrtbase.dll+0x37b0]
+C  [KERNEL32.DLL+0x2e8d7]
+C  [ntdll.dll+0x8c48c]
+
+
+siginfo: EXCEPTION_ACCESS_VIOLATION (0xc0000005), reading address 0x0000000000000000
+
+
+Registers:
+RAX=0x0000355f7c31bcb8, RBX=0x0000000000000000, RCX=0x0000000000000000, RDX=0x0000000000000001
+RSP=0x000000c114aff110, RBP=0x0000000000000001, RSI=0x000001ff9e3b08a8, RDI=0x000001ff9d4eddc0
+R8 =0x0000000000000001, R9 =0x0000000000000001, R10=0x0000000000000000, R11=0x000000c114aff188
+R12=0x0000000000000001, R13=0x000001ff86c671e0, R14=0x0000000000000001, R15=0x0000000000000000
+RIP=0x00007ffcf5a86cde, EFLAGS=0x0000000000010246
+
+XMM[0]=0x0000000000000000 0x0000000000000000
+XMM[1]=0x0000000000000000 0x0000000000000000
+XMM[2]=0x0000000000000000 0x0000000000000000
+XMM[3]=0x0000000000000000 0x0000000000000000
+XMM[4]=0x0000000000000000 0x0000000000000000
+XMM[5]=0x0000000000000000 0x0000000000000000
+XMM[6]=0x0000000000000000 0x0000000000000000
+XMM[7]=0x0000000000000000 0x0000000000000000
+XMM[8]=0x0000000000000000 0x0000000000000000
+XMM[9]=0x0000000000000000 0x0000000000000000
+XMM[10]=0x0000000000000000 0x0000000000000000
+XMM[11]=0x0000000000000000 0x0000000000000000
+XMM[12]=0x0000000000000000 0x0000000000000000
+XMM[13]=0x0000000000000000 0x0000000000000000
+XMM[14]=0x0000000000000000 0x0000000000000000
+XMM[15]=0x0000000000000000 0x0000000000000000
+  MXCSR=0x00001fa0
+
+
+Top of Stack: (sp=0x000000c114aff110)
+0x000000c114aff110:   000001ff9ec80000 0000000800000000
+0x000000c114aff120:   0000000800c80000 000001ff9e000000
+0x000000c114aff130:   000001ff9ec80000 000001f79e000000
+0x000000c114aff140:   000001ff9e000000 0000000000000001
+0x000000c114aff150:   000000c114aff260 0000000000000000
+0x000000c114aff160:   0000355f7c31bcb8 000001f79e000000
+0x000000c114aff170:   000001ff9d4eddc0 0000000000000000
+0x000000c114aff180:   000001ff9d4eddc0 00007ffcf5a87658
+0x000000c114aff190:   000001ff9e000000 0000000000000000
+0x000000c114aff1a0:   0000000000000000 0000000000000200
+0x000000c114aff1b0:   000001ff9e000000 0000000001000000
+0x000000c114aff1c0:   0000000000000000 0000000000010000
+0x000000c114aff1d0:   0000000000001000 ffffffff9d4edd00
+0x000000c114aff1e0:   0000000000000000 000001ff9d4f46f0
+0x000000c114aff1f0:   000001ff9e000000 0000355f7c31bc38
+0x000000c114aff200:   000001ff9e000000 0000000000000000
+0x000000c114aff210:   0000000000000000 000001ff9d4eddc0
+0x000000c114aff220:   000000c114aff3b0 00007ffcf5defd59
+0x000000c114aff230:   0000000000000002 00007ffcf63b6bc0
+0x000000c114aff240:   000001ff9d4eddc0 000001ff9d4eddc0
+0x000000c114aff250:   000000c114aff260 0000000000001000
+0x000000c114aff260:   000001ff9e000000 0000000001000000
+0x000000c114aff270:   0000000000000000 0000000000010000
+0x000000c114aff280:   0000000000001000 ffffffff9d4edd00
+0x000000c114aff290:   0000000000000000 000001ff9d4eddc0
+0x000000c114aff2a0:   000001ff9d4eddc0 00007ffcf5deff89
+0x000000c114aff2b0:   0000000000000000 0000000001000000
+0x000000c114aff2c0:   646d612d73776f64 282045524a203436
+0x000000c114aff2d0:   000000c114aff2e0 000000c114aff360
+0x000000c114aff2e0:   000001ff9e000000 0000000001000000
+0x000000c114aff2f0:   0000000000000000 0000000000010000
+0x000000c114aff300:   0000000000001000 ffffffff9d4edd00 
+
+Instructions: (pc=0x00007ffcf5a86cde)
+0x00007ffcf5a86bde:   b6 05 7b 39 92 00 38 83 a9 01 00 00 0f 85 8e 00
+0x00007ffcf5a86bee:   00 00 80 bb aa 01 00 00 00 75 2d 80 3d eb f0 98
+0x00007ffcf5a86bfe:   00 00 74 24 48 8b 05 0f f7 97 00 48 85 c0 0f 84
+0x00007ffcf5a86c0e:   84 00 00 00 48 8d 0d 57 93 71 00 e8 d2 06 db ff
+0x00007ffcf5a86c1e:   32 c0 48 83 c4 20 5b c3 80 bb 01 03 00 00 00 75
+0x00007ffcf5a86c2e:   1f 48 8b 05 da f6 97 00 c6 05 33 ff 92 00 00 48
+0x00007ffcf5a86c3e:   85 c0 74 0c 48 8d 0d 67 93 71 00 e8 52 b7 da ff
+0x00007ffcf5a86c4e:   80 bb 02 03 00 00 00 75 1f 48 8b 05 b2 f6 97 00
+0x00007ffcf5a86c5e:   c6 05 0c ff 92 00 00 48 85 c0 74 0c 48 8d 0d af
+0x00007ffcf5a86c6e:   93 71 00 e8 2a b7 da ff b0 01 48 83 c4 20 5b c3
+0x00007ffcf5a86c7e:   48 8b 05 8b f6 97 00 48 85 c0 74 0c 48 8d 0d 3f
+0x00007ffcf5a86c8e:   92 71 00 e8 0a b7 da ff 32 c0 48 83 c4 20 5b c3
+0x00007ffcf5a86c9e:   cc cc 4c 8b dc 57 48 83 ec 70 48 8b 05 51 e7 94
+0x00007ffcf5a86cae:   00 48 33 c4 48 89 44 24 50 80 3d e2 34 92 00 00
+0x00007ffcf5a86cbe:   49 89 5b 10 49 89 6b 18 0f b6 ea 49 89 73 f0 48
+0x00007ffcf5a86cce:   8b f1 74 17 80 39 00 75 12 48 8b 0d b2 3c 98 00
+0x00007ffcf5a86cde:   48 8b 01 ff 50 20 48 8b d8 eb 08 48 8b 59 18 48
+0x00007ffcf5a86cee:   83 c3 04 48 8b 05 98 3d 98 00 40 b7 01 48 85 c0
+0x00007ffcf5a86cfe:   74 0f 48 8b d3 48 8d 0d 86 7b 71 00 e8 c1 8a f0
+0x00007ffcf5a86d0e:   ff 48 8d 54 24 20 48 8b cb e8 b4 f2 3b 00 85 c0
+0x00007ffcf5a86d1e:   74 28 40 84 ed 74 23 48 8b 05 ec f5 97 00 48 85
+0x00007ffcf5a86d2e:   c0 74 47 48 8b d3 48 8d 0d 7d 7b 71 00 e8 b0 05
+0x00007ffcf5a86d3e:   db ff 40 32 ff e9 31 01 00 00 80 3e 02 75 33 48
+0x00007ffcf5a86d4e:   8b cb e8 0b 90 3b 00 84 c0 0f 85 1c 01 00 00 48
+0x00007ffcf5a86d5e:   8b 05 b4 f5 97 00 48 85 c0 74 0f 48 8b d3 48 8d
+0x00007ffcf5a86d6e:   0d 75 7b 71 00 e8 78 05 db ff 40 32 ff e9 f9 00
+0x00007ffcf5a86d7e:   00 00 48 8b 46 08 48 63 6c 24 34 4c 89 74 24 60
+0x00007ffcf5a86d8e:   4c 8b 76 10 48 85 c0 74 0d 48 3b 44 24 40 74 06
+0x00007ffcf5a86d9e:   40 0f b6 f7 eb 0c 40 32 f6 4c 3b f5 0f 84 c4 00
+0x00007ffcf5a86dae:   00 00 48 8b 05 61 f5 97 00 40 32 ff 40 38 3d 89
+0x00007ffcf5a86dbe:   ed 98 00 74 28 48 85 c0 0f 84 a8 00 00 00 40 84
+0x00007ffcf5a86dce:   f6 48 8d 05 32 7b 71 00 48 8d 0d 43 7b 71 00 48 
+
+
+
+---------------  P R O C E S S  ---------------
+
+Threads class SMR info:
+_java_thread_list=0x00007ffcf63ba1c8, length=0, elements={
+}
+
+Java Threads: ( => current thread )
+Total: 0
+
+Other Threads:
+  0x000001ff89089330 WorkerThread "GC Thread#0"                     [id=23128, stack(0x000000c114b00000,0x000000c114c00000) (1024K)]
+  0x000001ff890997e0 ConcurrentGCThread "G1 Main Marker"            [id=8372, stack(0x000000c114c00000,0x000000c114d00000) (1024K)]
+  0x000001ff8909b070 WorkerThread "G1 Conc#0"                       [id=22656, stack(0x000000c114d00000,0x000000c114e00000) (1024K)]
+  0x000001ff9d4ea020 ConcurrentGCThread "G1 Refine#0"               [id=22592, stack(0x000000c114e00000,0x000000c114f00000) (1024K)]
+  0x000001ff9d4ea940 ConcurrentGCThread "G1 Service"                [id=20336, stack(0x000000c114f00000,0x000000c115000000) (1024K)]
+
+=>0x000001ff8903ea20 (exited) JavaThread "Unknown thread"    [_thread_in_vm, id=19352, stack(0x000000c114a00000,0x000000c114b00000) (1024K)]
+Total: 6
+
+Threads with active compile tasks:
+Total: 0
+
+VM state: not at safepoint (not fully initialized)
+
+VM Mutex/Monitor currently owned by a thread: None
+
+Heap address: 0x0000000085200000, size: 1966 MB, Compressed Oops mode: 32-bit
+
+CDS archive(s) mapped at: [0x0000000000000000-0x0000000000000000-0x0000000000000000), size 0, SharedBaseAddress: 0x0000000800000000, ArchiveRelocationMode: 1.
+Narrow klass base: 0x0000000000000000, Narrow klass shift: 0, Narrow klass range: 0x0
+
+GC Precious Log:
+ CardTable entry size: 512
+ Card Set container configuration: InlinePtr #cards 5 size 8 Array Of Cards #cards 12 size 40 Howl #buckets 4 coarsen threshold 1843 Howl Bitmap #cards 512 size 80 coarsen threshold 460 Card regions per heap region 1 cards per card region 2048
+ CPUs: 12 total, 12 available
+ Memory: 7863M
+ Large Page Support: Disabled
+ NUMA Support: Disabled
+ Compressed Oops: Enabled (32-bit)
+ Heap Region Size: 1M
+ Heap Min Capacity: 8M
+ Heap Initial Capacity: 124M
+ Heap Max Capacity: 1966M
+ Pre-touch: Disabled
+ Parallel Workers: 10
+ Concurrent Workers: 3
+ Concurrent Refinement Workers: 10
+ Periodic GC: Disabled
+
+Heap:
+ garbage-first heap   total 126976K, used 0K [0x0000000085200000, 0x0000000100000000)
+  region size 1024K, 0 young (0K), 0 survivors (0K)
+
+[error occurred during error reporting (printing heap information), id 0xc0000005, EXCEPTION_ACCESS_VIOLATION (0xc0000005) at pc=0x00007ffcf5ea13b9]
+GC Heap History (0 events):
+No events
+
+Dll operation events (1 events):
+Event: 0.004 Loaded shared library C:\Users\purva\AppData\Roaming\Code\User\globalStorage\pleiades.java-extension-pack-jdk\java\21\bin\java.dll
+
+Deoptimization events (0 events):
+No events
+
+Classes loaded (0 events):
+No events
+
+Classes unloaded (0 events):
+No events
+
+Classes redefined (0 events):
+No events
+
+Internal exceptions (0 events):
+No events
+
+ZGC Phase Switch (0 events):
+No events
+
+VM Operations (0 events):
+No events
+
+Memory protections (0 events):
+No events
+
+Nmethod flushes (0 events):
+No events
+
+Events (0 events):
+No events
+
+
+Dynamic libraries:
+0x00007ff67e440000 - 0x00007ff67e44e000 	C:\Users\purva\AppData\Roaming\Code\User\globalStorage\pleiades.java-extension-pack-jdk\java\21\bin\java.exe
+0x00007ffdb5340000 - 0x00007ffdb55a7000 	C:\WINDOWS\SYSTEM32\ntdll.dll
+0x00007ffdb4180000 - 0x00007ffdb4249000 	C:\WINDOWS\System32\KERNEL32.DLL
+0x00007ffdb2610000 - 0x00007ffdb2a01000 	C:\WINDOWS\System32\KERNELBASE.dll
+0x00007ffdb2b80000 - 0x00007ffdb2ccb000 	C:\WINDOWS\System32\ucrtbase.dll
+0x00007ffd90770000 - 0x00007ffd9078e000 	C:\Users\purva\AppData\Roaming\Code\User\globalStorage\pleiades.java-extension-pack-jdk\java\21\bin\VCRUNTIME140.dll
+0x00007ffd90750000 - 0x00007ffd90768000 	C:\Users\purva\AppData\Roaming\Code\User\globalStorage\pleiades.java-extension-pack-jdk\java\21\bin\jli.dll
+0x00007ffdb30e0000 - 0x00007ffdb32a5000 	C:\WINDOWS\System32\USER32.dll
+0x00007ffd8f120000 - 0x00007ffd8f3b3000 	C:\WINDOWS\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.26100.8037_none_3e092faae333b53b\COMCTL32.dll
+0x00007ffdb2a10000 - 0x00007ffdb2a37000 	C:\WINDOWS\System32\win32u.dll
+0x00007ffdb4a70000 - 0x00007ffdb4b19000 	C:\WINDOWS\System32\msvcrt.dll
+0x00007ffdb4c40000 - 0x00007ffdb4c6b000 	C:\WINDOWS\System32\GDI32.dll
+0x00007ffdb2e40000 - 0x00007ffdb2f6b000 	C:\WINDOWS\System32\gdi32full.dll
+0x00007ffdb2a40000 - 0x00007ffdb2ae3000 	C:\WINDOWS\System32\msvcp_win.dll
+0x00007ffdb3340000 - 0x00007ffdb3371000 	C:\WINDOWS\System32\IMM32.DLL
+0x00007ffd90740000 - 0x00007ffd9074c000 	C:\Users\purva\AppData\Roaming\Code\User\globalStorage\pleiades.java-extension-pack-jdk\java\21\bin\vcruntime140_1.dll
+0x00007ffd67ea0000 - 0x00007ffd67f2d000 	C:\Users\purva\AppData\Roaming\Code\User\globalStorage\pleiades.java-extension-pack-jdk\java\21\bin\msvcp140.dll
+0x00007ffcf5770000 - 0x00007ffcf6511000 	C:\Users\purva\AppData\Roaming\Code\User\globalStorage\pleiades.java-extension-pack-jdk\java\21\bin\server\jvm.dll
+0x00007ffdb5240000 - 0x00007ffdb52fb000 	C:\WINDOWS\System32\ADVAPI32.dll
+0x00007ffdb5060000 - 0x00007ffdb5107000 	C:\WINDOWS\System32\sechost.dll
+0x00007ffdb4ca0000 - 0x00007ffdb4db8000 	C:\WINDOWS\System32\RPCRT4.dll
+0x00007ffdb4250000 - 0x00007ffdb42c4000 	C:\WINDOWS\System32\WS2_32.dll
+0x00007ffdb1a80000 - 0x00007ffdb1ade000 	C:\WINDOWS\SYSTEM32\POWRPROF.dll
+0x00007ffd9fed0000 - 0x00007ffd9fedb000 	C:\WINDOWS\SYSTEM32\VERSION.dll
+0x00007ffda7ae0000 - 0x00007ffda7b15000 	C:\WINDOWS\SYSTEM32\WINMM.dll
+0x00007ffdb1a60000 - 0x00007ffdb1a74000 	C:\WINDOWS\SYSTEM32\UMPDC.dll
+0x00007ffdb09b0000 - 0x00007ffdb09cb000 	C:\WINDOWS\SYSTEM32\kernel.appcore.dll
+0x00007ffd90730000 - 0x00007ffd9073a000 	C:\Users\purva\AppData\Roaming\Code\User\globalStorage\pleiades.java-extension-pack-jdk\java\21\bin\jimage.dll
+0x00007ffdafad0000 - 0x00007ffdafd12000 	C:\WINDOWS\SYSTEM32\DBGHELP.DLL
+0x00007ffdb3b50000 - 0x00007ffdb3ed2000 	C:\WINDOWS\System32\combase.dll
+0x00007ffdb4e80000 - 0x00007ffdb4f57000 	C:\WINDOWS\System32\OLEAUT32.dll
+0x00007ffd8d5e0000 - 0x00007ffd8d61b000 	C:\WINDOWS\SYSTEM32\dbgcore.DLL
+0x00007ffdb2f70000 - 0x00007ffdb3015000 	C:\WINDOWS\System32\bcryptPrimitives.dll
+0x00007ffd7d6b0000 - 0x00007ffd7d6d0000 	C:\Users\purva\AppData\Roaming\Code\User\globalStorage\pleiades.java-extension-pack-jdk\java\21\bin\java.dll
+
+JVMTI agents: none
+
+dbghelp: loaded successfully - version: 4.0.5 - missing functions: none
+symbol engine: initialized successfully - sym options: 0x614 - pdb path: .;C:\Users\purva\AppData\Roaming\Code\User\globalStorage\pleiades.java-extension-pack-jdk\java\21\bin;C:\WINDOWS\SYSTEM32;C:\WINDOWS\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.26100.8037_none_3e092faae333b53b;C:\Users\purva\AppData\Roaming\Code\User\globalStorage\pleiades.java-extension-pack-jdk\java\21\bin\server
+
+VM Arguments:
+jvm_args: -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 -Dclassworlds.conf=C:\Users\purva\.m2\wrapper\dists\apache-maven-3.9.11\03d7e36a140982eea48e22c1dcac01d8862b2550b2939e09a0809bbc5182a5bc\bin\m2.conf -Dmaven.home=C:\Users\purva\.m2\wrapper\dists\apache-maven-3.9.11\03d7e36a140982eea48e22c1dcac01d8862b2550b2939e09a0809bbc5182a5bc -Dlibrary.jansi.path=C:\Users\purva\.m2\wrapper\dists\apache-maven-3.9.11\03d7e36a140982eea48e22c1dcac01d8862b2550b2939e09a0809bbc5182a5bc\lib\jansi-native -Dmaven.multiModuleProjectDirectory=D:\RentMyStyle_Final\RentMyStyle\project\demo\demo 
+java_command: org.codehaus.plexus.classworlds.launcher.Launcher spring-boot:run
+java_class_path (initial): C:\Users\purva\.m2\wrapper\dists\apache-maven-3.9.11\03d7e36a140982eea48e22c1dcac01d8862b2550b2939e09a0809bbc5182a5bc\boot\plexus-classworlds-2.9.0.jar
+Launcher Type: SUN_STANDARD
+
+[Global flags]
+     intx CICompilerCount                          = 4                                         {product} {ergonomic}
+     uint ConcGCThreads                            = 3                                         {product} {ergonomic}
+     uint G1ConcRefinementThreads                  = 10                                        {product} {ergonomic}
+   size_t G1HeapRegionSize                         = 1048576                                   {product} {ergonomic}
+    uintx GCDrainStackTargetSize                   = 64                                        {product} {ergonomic}
+   size_t InitialHeapSize                          = 130023424                                 {product} {ergonomic}
+   size_t MarkStackSize                            = 4194304                                   {product} {ergonomic}
+   size_t MaxHeapSize                              = 2061500416                                {product} {ergonomic}
+   size_t MaxNewSize                               = 1236271104                                {product} {ergonomic}
+   size_t MinHeapDeltaBytes                        = 1048576                                   {product} {ergonomic}
+   size_t MinHeapSize                              = 8388608                                   {product} {ergonomic}
+    uintx NonNMethodCodeHeapSize                   = 5839372                                {pd product} {ergonomic}
+    uintx NonProfiledCodeHeapSize                  = 122909434                              {pd product} {ergonomic}
+    uintx ProfiledCodeHeapSize                     = 122909434                              {pd product} {ergonomic}
+    uintx ReservedCodeCacheSize                    = 251658240                              {pd product} {ergonomic}
+     bool SegmentedCodeCache                       = true                                      {product} {ergonomic}
+   size_t SoftMaxHeapSize                          = 2061500416                             {manageable} {ergonomic}
+     bool UseCompressedOops                        = true                           {product lp64_product} {ergonomic}
+     bool UseG1GC                                  = true                                      {product} {ergonomic}
+     bool UseLargePagesIndividualAllocation        = false                                  {pd product} {ergonomic}
+
+Logging:
+Log output configuration:
+ #0: stdout all=warning uptime,level,tags foldmultilines=false
+ #1: stderr all=off uptime,level,tags foldmultilines=false
+
+Release file:
+<release file has not been read>
+Environment Variables:
+JAVA_HOME=C:\Users\purva\AppData\Roaming\Code\User\globalStorage\pleiades.java-extension-pack-jdk\java\21
+JAVA_TOOL_OPTIONS=-Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8
+PATH=C:\Users\purva\AppData\Roaming\Code\User\globalStorage\pleiades.java-extension-pack-jdk\gradle\latest\bin;C:\Users\purva\AppData\Roaming\Code\User\globalStorage\pleiades.java-extension-pack-jdk\maven\latest\bin;c:\Users\purva\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\purva\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;C:\Users\purva\AppData\Roaming\Code\User\globalStorage\pleiades.java-extension-pack-jdk\java\21\bin;C:\Python312\Scripts\;C:\Python312\;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\MinGW\bin;C:\ProgramData\chocolatey\bin;D:\Git\cmd;C:\Program Files\nodejs\;C:\Program Files\MySQL\MySQL Shell 8.0\bin;C:\Program Files\MySQL\MySQL Server 8.0\bin;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\purva\AppData\Local\Programs\Python\Python310\Scripts\;C:\Users\purva\AppData\Local\Programs\Python\Python310\;C:\Users\purva\AppData\Local\Microsoft\WindowsApps;C:\Users\purva\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\purva\AppData\Roaming\npm;C:\Users\purva\AppData\Local\Programs\Antigravity\bin
+USERNAME=purva
+LANG=en_US.UTF-8
+OS=Windows_NT
+PROCESSOR_IDENTIFIER=Intel64 Family 6 Model 154 Stepping 4, GenuineIntel
+TMP=C:\Users\purva\AppData\Local\Temp
+TEMP=C:\Users\purva\AppData\Local\Temp
+
+
+
+
+Periodic native trim disabled
+
+---------------  S Y S T E M  ---------------
+
+OS:
+ Windows 11 , 64 bit Build 26100 (10.0.26100.7920)
+OS uptime: 0 days 11:27 hours
+Hyper-V role detected
+
+CPU: total 12 (initial active 12) (6 cores per cpu, 2 threads per core) family 6 model 154 stepping 4 microcode 0x42c, cx8, cmov, fxsr, ht, mmx, 3dnowpref, sse, sse2, sse3, ssse3, sse4.1, sse4.2, popcnt, lzcnt, tsc, tscinvbit, avx, avx2, aes, erms, clmul, bmi1, bmi2, adx, sha, fma, vzeroupper, clflush, clflushopt, clwb, hv, serialize, rdtscp, rdpid, fsrm, f16c, cet_ibt, cet_ss
+Processor Information for processor 0
+  Max Mhz: 1300, Current Mhz: 1300, Mhz Limit: 1300
+Processor Information for processor 1
+  Max Mhz: 1300, Current Mhz: 1300, Mhz Limit: 1300
+Processor Information for processor 2
+  Max Mhz: 1300, Current Mhz: 1300, Mhz Limit: 1300
+Processor Information for processor 3
+  Max Mhz: 1300, Current Mhz: 1300, Mhz Limit: 1300
+Processor Information for processor 4
+  Max Mhz: 1300, Current Mhz: 900, Mhz Limit: 897
+Processor Information for processor 5
+  Max Mhz: 1300, Current Mhz: 900, Mhz Limit: 897
+Processor Information for processor 6
+  Max Mhz: 1300, Current Mhz: 900, Mhz Limit: 897
+Processor Information for processor 7
+  Max Mhz: 1300, Current Mhz: 900, Mhz Limit: 897
+Processor Information for processor 8
+  Max Mhz: 1300, Current Mhz: 900, Mhz Limit: 897
+Processor Information for processor 9
+  Max Mhz: 1300, Current Mhz: 900, Mhz Limit: 897
+Processor Information for processor 10
+  Max Mhz: 1300, Current Mhz: 900, Mhz Limit: 897
+Processor Information for processor 11
+  Max Mhz: 1300, Current Mhz: 900, Mhz Limit: 897
+
+Memory: 4k page, system-wide physical 7863M (1334M free)
+TotalPageFile size 15726M (AvailPageFile size 6095M)
+current process WorkingSet (physical memory assigned to process): 26M, peak: 26M
+current process commit charge ("private bytes"): 204M, peak: 204M
+
+vm_info: OpenJDK 64-Bit Server VM (21.0.10+7-LTS) for windows-amd64 JRE (21.0.10+7-LTS), built on 2026-01-20T00:00:00Z by "admin" with MS VC++ 17.12 (VS2022)
+
+END.
