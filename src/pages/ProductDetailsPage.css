@@ -1,0 +1,130 @@
+.details-wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  padding: 40px;
+}
+
+.details-card {
+  background: white;
+  display: flex;
+  gap: 40px;
+  padding: 30px;
+  border-radius: 20px;
+  max-width: 900px;
+  width: 100%;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+}
+
+.image-box {
+  flex: 1;
+  overflow: hidden;
+  border-radius: 15px;
+}
+
+.image-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.image-box img:hover {
+  transform: scale(1.1);
+}
+
+.info-box {
+  flex: 1;
+}
+
+.brand {
+  color: gray;
+  margin-bottom: 10px;
+}
+
+.price {
+  color: #e91e63;
+  margin-bottom: 20px;
+}
+
+.sizes button {
+  margin-right: 10px;
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  background: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.sizes button.active,
+.sizes button:hover {
+  background: #e91e63;
+  color: white;
+}
+
+.days {
+  margin: 20px 0;
+}
+
+.days input {
+  width: 80px;
+  padding: 6px;
+  margin-left: 10px;
+}
+
+.rent-btn {
+  background: linear-gradient(135deg, #ff416c, #ff4b2b);
+  color: white;
+  border: none;
+  padding: 14px 30px;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.rent-btn:hover {
+  transform: scale(1.05);
+}
+
+/* Animation */
+.fade-in {
+  animation: fadeSlide 0.6s ease;
+}
+
+@keyframes fadeSlide {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Cart popup animation */
+.cart-popup {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: #ff4d6d;
+  color: #fff;
+  padding: 15px 25px;
+  border-radius: 15px;
+  font-weight: bold;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  animation: popupBounce 0.6s ease forwards;
+  z-index: 1000;
+}
+
+@keyframes popupBounce {
+  0% { transform: translateY(-50px) scale(0.7); opacity: 0; }
+  50% { transform: translateY(10px) scale(1.1); opacity: 1; }
+  70% { transform: translateY(-5px) scale(0.95); }
+  100% { transform: translateY(0) scale(1); opacity: 1; }
+}
+

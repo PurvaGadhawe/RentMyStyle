@@ -1,0 +1,116 @@
+/* ===== GLOBAL ===== */
+.home-wrapper {
+  font-family: "Segoe UI", sans-serif;
+  overflow-x: hidden;
+}
+
+/* ===== HERO ===== */
+.hero {
+  position: relative;
+  height: 90vh;
+  width: 100%;
+  overflow: hidden;
+}
+
+.hero-slide {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 1.5s ease-in-out;
+}
+
+.hero-slide.active {
+  opacity: 1;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  animation: fadeUp 1.5s ease;
+}
+
+.hero-overlay h1 {
+  font-size: 60px;
+  letter-spacing: 2px;
+}
+
+.hero-overlay p {
+  font-size: 22px;
+  margin: 10px 0 30px;
+}
+
+/* ===== BUTTON ===== */
+.primary-btn {
+  padding: 14px 40px;
+  border: none;
+  font-size: 16px;
+  background: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.primary-btn:hover {
+  background: black;
+  color: white;
+  transform: scale(1.05);
+}
+
+/* ===== CATEGORY ===== */
+.category-section {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  padding: 80px 0;
+}
+
+.category-card {
+  width: 300px;
+  cursor: pointer;
+  text-align: center;
+  transition: transform 0.4s, box-shadow 0.4s;
+}
+
+.category-card img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  border-radius: 14px;
+}
+
+.category-card h2 {
+  margin-top: 15px;
+}
+
+.category-card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+/* ===== FOOTER ===== */
+.home-footer {
+  background: #111;
+  color: #aaa;
+  text-align: center;
+  padding: 30px;
+  font-size: 14px;
+}
+
+/* ===== ANIMATION ===== */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

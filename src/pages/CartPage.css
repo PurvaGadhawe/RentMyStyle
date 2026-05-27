@@ -1,0 +1,259 @@
+/* .cart-wrapper {
+  max-width: 1000px;
+  margin: 50px auto;
+  padding: 20px;
+}
+
+.cart-wrapper h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #ff4081;
+  text-transform: uppercase;
+}
+
+.cart-item {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+  padding: 15px;
+  border-radius: 12px;
+  background: #f3f3f3;
+  align-items: center;
+  transition: transform 0.3s;
+}
+
+.cart-item:hover {
+  transform: scale(1.02);
+  box-shadow: 0px 4px 20px rgba(0,0,0,0.2);
+}
+
+.cart-item img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.cart-info {
+  flex: 1;
+}
+
+.days-control {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 10px 0;
+}
+
+.days-control button {
+  padding: 5px 10px;
+  border: none;
+  background-color: #ff4081;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.days-control span {
+  font-size: 16px;
+  min-width: 30px;
+  text-align: center;
+}
+
+.remove-btn {
+  padding: 6px 12px;
+  border: none;
+  background-color: #e53935;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 5px;
+}
+
+.checkout-section {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.checkout-btn {
+  padding: 12px 25px;
+  font-size: 18px;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.checkout-btn:hover {
+  background-color: #43a047;
+}
+
+.fade-in {
+  animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px);}
+  to { opacity: 1; transform: translateY(0);}
+} */
+
+
+.cart-wrapper {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.cart-title {
+  text-align: center;
+  font-size: 32px;
+  color: #ff4b2b;
+  margin-bottom: 30px;
+}
+
+/* Cart Card */
+.cart-card {
+  display: flex;
+  align-items: center;
+  background: linear-gradient(135deg, #ffecd2, #fcb69f);
+  border-radius: 15px;
+  padding: 15px;
+  margin-bottom: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  animation: slideUp 0.4s ease;
+}
+
+.cart-card img {
+  width: 120px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-right: 20px;
+}
+
+/* Info */
+.cart-info {
+  flex: 1;
+}
+
+.cart-info h3 {
+  margin: 0;
+  color: #333;
+}
+
+.cart-info p {
+  margin: 4px 0;
+  color: #555;
+}
+
+/* Days control */
+.days-control {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 10px 0;
+}
+
+.days-control button {
+  background: #ff6a6a;
+  border: none;
+  color: white;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  font-size: 18px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.days-control button:hover {
+  transform: scale(1.2);
+}
+
+.days-control span {
+  font-weight: bold;
+}
+
+/* Remove button */
+.remove-btn {
+  background: #ff3d00;
+  border: none;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.remove-btn:hover {
+  background: #d32f2f;
+  transform: scale(1.05);
+}
+
+/* Footer */
+.cart-footer {
+  margin-top: 30px;
+  text-align: center;
+}
+
+.checkout-btn {
+  margin-top: 15px;
+  background: linear-gradient(90deg, #00c6ff, #0072ff);
+  border: none;
+  color: white;
+  padding: 12px 30px;
+  font-size: 18px;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.checkout-btn:hover {
+  transform: scale(1.1);
+}
+
+/* Empty cart */
+.empty-cart {
+  text-align: center;
+  margin-top: 100px;
+}
+
+.empty-cart h2 {
+  color: #ff6a6a;
+}
+
+.empty-cart button {
+  margin-top: 20px;
+  background: #ffb86c;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 25px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* Animations */
+.fade-in {
+  animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

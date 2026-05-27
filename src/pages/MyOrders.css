@@ -1,0 +1,111 @@
+.orders-container {
+  min-height: 100vh;
+  padding: 40px;
+  background: linear-gradient(135deg, #fdfbfb, #ebedee);
+}
+
+.orders-title {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.orders-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.order-card {
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.order-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+}
+
+.order-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.order-header h3 {
+  margin: 0;
+  color: #222;
+}
+
+.status {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.delivered {
+  background: #d4f8e8;
+  color: #1e7f5c;
+}
+
+.ontheway {
+  background: #fff1c1;
+  color: #a07800;
+}
+
+.order-date {
+  margin-top: 10px;
+  color: #666;
+  font-size: 14px;
+}
+
+.empty-text {
+  text-align: center;
+  font-size: 18px;
+  color: #777;
+}
+
+/* Animation */
+.fade-in {
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.delete-order-btn {
+  margin-top: 12px;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  background: #f44336;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-size: 14px;
+}
+
+.delete-order-btn:hover {
+  background: #e53935;
+  transform: scale(1.05);
+  box-shadow: 0 4px 8px rgba(244, 67, 54, 0.3);
+}
+
+.delete-order-btn:active {
+  transform: scale(0.98);
+}
